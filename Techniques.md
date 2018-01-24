@@ -1,0 +1,7 @@
+Welcome to the TechniquesLibrary wiki!
+
+This repository contains codes and data related to two projects: 1) Observing System Response calibration and characterization, and 2) Nebular Plasma diagnostics analysis. 
+
+At the time of this writing (1/24/2018), only the system response work has been developed. Detailed results and descriptions are provided in the document _System Performance and Flux Calibration.docx_ under the /Projects/Techniques/Flux Calibration directory.
+
+Further pages on this wiki describe the meta-data architecture...
